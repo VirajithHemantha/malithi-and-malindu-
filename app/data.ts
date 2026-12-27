@@ -42,8 +42,8 @@ export const invitation = {
   maxGuests: 4,
 
   // Google Apps Script web app URL (ends in /exec). RSVPs and wishes are saved through it.
-  // Until this is filled in, both forms show guests an error instead of sending.
-  sheetUrl: "",
+  // If this is empty or wrong, both forms show guests an error instead of sending.
+  sheetUrl: "https://script.google.com/macros/s/AKfycbzFYLklOJvFVT52w7G6Bx4qh2eTfD2ZrUwTrWx1c3f0g-cAJ5Vy9vEqs2Iiy5jBrBVy/exec",
 
   // Photos (set to null to show the "Your photo" placeholder)
   heroPhoto: "/photos/hero.webp" as string | null,

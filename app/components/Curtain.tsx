@@ -8,7 +8,7 @@ import { C, F, invitation as inv } from "../data";
 const shadow = "0 1px 10px rgba(255,253,248,0.9)";
 const ease = [0.65, 0, 0.35, 1] as const;
 
-export default function Curtain({ open, onOpen }: { open: boolean; onOpen: () => void }) {
+export default function Curtain({ open, onOpen, guest }: { open: boolean; onOpen: () => void; guest?: string }) {
   // lock page scroll while the curtain is closed
   useEffect(() => {
     document.documentElement.style.overflow = open ? "" : "hidden";
@@ -78,6 +78,11 @@ export default function Curtain({ open, onOpen }: { open: boolean; onOpen: () =>
               <p className="mb-4 text-[10px] uppercase tracking-[0.5em]" style={{ fontFamily: F.sans, color: C.gold, textShadow: shadow }}>
                 You&apos;re Invited
               </p>
+              {guest && (
+                <p className="mb-5 text-xl [overflow-wrap:anywhere]" style={{ fontFamily: F.marcellus, color: C.ink, textShadow: shadow, textWrap: "balance" }}>
+                  {guest}
+                </p>
+              )}
               <h2
                 className="mb-3 uppercase leading-[1.05]"
                 style={{

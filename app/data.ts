@@ -25,16 +25,25 @@ export const F = {
 };
 
 export const invitation = {
-  bride: "Nethmi",
-  groom: "Kavindu",
-  initials: ["N", "K"] as const,
+  bride: "Malithi",
+  groom: "Malindu",
+  initials: ["M", "M"] as const,
+  // Hosts: the bride's parents, then the groom's
+  parents: [
+    "Mr. B.K. Maithree Priyawardhana Rodrigo & Mrs. H.M.D. Niranjala Darshani",
+    "Mr. K. Pradeep Samantha & Mrs. A.A. Nilanthi Kumari Manike",
+  ],
   // ISO date-time with Sri Lanka offset — drives the countdown & calendar links
-  weddingStart: "2027-12-12T09:45:00+05:30",
-  weddingEnd: "2027-12-12T23:30:00+05:30",
-  dateLong: "Sunday, December 12, 2027",
-  dateShort: "12 . 12 . 27",
-  rsvpBy: "Kindly respond by the 15th of November 2027",
+  weddingStart: "2027-01-14T08:30:00+05:30",
+  weddingEnd: "2027-01-14T10:30:00+05:30", // assumed end time, only used by "add to calendar"
+  dateLong: "Thursday, 14 January 2027",
+  dateShort: "14 . 01 . 2027",
+  rsvpBy: "Kindly respond at your earliest convenience",
   maxGuests: 4,
+
+  // Google Apps Script web app URL (ends in /exec). RSVPs and wishes are saved through it.
+  // Until this is filled in, both forms show guests an error instead of sending.
+  sheetUrl: "",
 
   // Photos (set to null to show the "Your photo" placeholder)
   heroPhoto: "/photos/hero.webp" as string | null,
@@ -42,8 +51,7 @@ export const invitation = {
 
 
   events: [
-    { icon: "rings", title: "PORUWA CEREMONY", time: "9:45 AM", place: "Jetwing Lighthouse, Galle", detail: "Traditional Poruwa ceremony on the Ocean Lawn" },
-    { icon: "utensils", title: "RECEPTION", time: "6:30 PM", place: "Jetwing Lighthouse, Galle", detail: "Dinner, music and dancing in the Ballroom" },
+    { icon: "rings", title: "SACRAMENT OF HOLY MATRIMONY", time: "8:30 AM", place: "St. Nicholas Church – Bopitiya", detail: "" },
   ],
 
   dressCode: {
@@ -53,8 +61,8 @@ export const invitation = {
   },
 
   venue: {
-    name: "Jetwing Lighthouse",
-    address: "Dadella, Galle 80000, Sri Lanka",
+    name: "St. Nicholas Church",
+    address: "Bopitiya, Sri Lanka",
   },
 
 };
